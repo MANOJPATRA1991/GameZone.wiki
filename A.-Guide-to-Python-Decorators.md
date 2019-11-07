@@ -1,0 +1,1 @@
+[Guide to Python Decorators](https://www.thecodeship.com/patterns/guide-to-python-function-decorators/)
